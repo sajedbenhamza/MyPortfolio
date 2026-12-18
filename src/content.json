@@ -216,13 +216,18 @@
       }
     ],
     "form": {
+      "accessKey": "cdf14fb8-92e1-48ec-bc97-cce60d139ef9",
+      "emailSubject": "New message from your portfolio",
       "nameLabel": "NAME",
       "namePlaceholder": "YOUR NAME",
       "emailLabel": "EMAIL",
       "emailPlaceholder": "YOUR EMAIL",
       "messageLabel": "MESSAGE",
       "messagePlaceholder": "TELL ME ABOUT YOUR PROJECT",
-      "buttonText": "SEND"
+      "buttonText": "SEND",
+      "sendingText": "SENDING…",
+      "successMessage": "THANKS! YOUR MESSAGE IS ON ITS WAY. I'LL GET BACK TO YOU SOON.",
+      "errorMessage": "SORRY, THE MESSAGE COULD NOT BE SENT. PLEASE EMAIL ME DIRECTLY."
     }
   },
   "footer": {
