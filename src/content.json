@@ -52,7 +52,7 @@
     "text": "I'm a software developer interested in building useful and creative digital products while exploring cybersecurity, artificial intelligence, robotics and emerging technologies.",
     "portrait": "/portrait.png",
     "portraitAlt": "Portrait of Sajed Ben Hamza",
-    "portraitBlackAndWhite": true,
+    "portraitBlackAndWhite": false,
     "portraitWords": [
       "\"Any sufficiently advanced technology is indistinguishable from magic.\" "
     ],
