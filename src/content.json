@@ -49,15 +49,16 @@
   "about": {
     "visible": true,
     "title": "WHO AM I?",
-    "text": "I'm a software developer interested in building useful digital products while exploring cybersecurity, artificial intelligence, robotics and emerging technologies.",
+    "text": "I'm a software developer interested in building useful and creative digital products while exploring cybersecurity, artificial intelligence, robotics and emerging technologies.",
     "portrait": "/portrait.png",
     "portraitAlt": "Portrait of Sajed Ben Hamza",
     "portraitBlackAndWhite": true,
     "portraitWords": [
-      "B U I L D I N G",
-      "T H I N G S",
-      "T H A T  L A S T",
-      "W I T H   P A S S I O N "
+      "QUO VADIS ? ",
+      "L o o k i n g ",
+      "B a c k",
+      " t o M o v e ",
+      "F o r w a r d ..."
     ],
     "focusAreas": [
       "FULL-STACK DEVELOPMENT",
