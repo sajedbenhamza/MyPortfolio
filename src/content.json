@@ -1,0 +1,253 @@
+{
+  "site": {
+    "pageTitle": "Sajed Ben Hamza — Software Developer",
+    "brandName": "SAJED.BENHAMZA",
+    "brandSubtitle": "SOFTWARE DEVELOPER",
+    "statusText": "AVAILABLE FOR OPPORTUNITIES",
+    "showStatus": true
+  },
+  "theme": {
+    "ink": "#111111",
+    "paper": "#f3efe6",
+    "accent": "#d8ff52"
+  },
+  "nav": {
+    "items": [
+      {
+        "label": "WORK",
+        "target": "work"
+      },
+      {
+        "label": "ABOUT",
+        "target": "about"
+      },
+      {
+        "label": "EXPERIENCE",
+        "target": "experience"
+      },
+      {
+        "label": "CONTACT",
+        "target": "contact"
+      }
+    ]
+  },
+  "hero": {
+    "nameLines": [
+      "SAJED",
+      "BEN",
+      "HAMZA"
+    ],
+    "role": "SOFTWARE DEVELOPER",
+    "focus": "FULL-STACK / CYBERSECURITY / AI",
+    "intro": "I build digital products, explore emerging technologies, and enjoy turning complex ideas into practical software.",
+    "bottomLine": [
+      "BASED IN TUNISIA",
+      "OPEN TO INTERNATIONAL OPPORTUNITIES",
+      "2026"
+    ]
+  },
+  "about": {
+    "visible": true,
+    "title": "WHO AM I?",
+    "text": "I'm a software developer interested in building useful digital products while exploring cybersecurity, artificial intelligence, robotics and emerging technologies.",
+    "portrait": "/portrait.png",
+    "portraitAlt": "Portrait of Sajed Ben Hamza",
+    "portraitBlackAndWhite": true,
+    "portraitWords": [
+      "BUILDING",
+      "THINGS",
+      "THAT LAST"
+    ],
+    "focusAreas": [
+      "FULL-STACK DEVELOPMENT",
+      "CYBERSECURITY",
+      "ARTIFICIAL INTELLIGENCE",
+      "ROBOTICS"
+    ]
+  },
+  "skills": {
+    "visible": true,
+    "title": "TOOLS I SPEAK",
+    "items": [
+      "REACT",
+      "JAVASCRIPT",
+      "React Native ",
+      "NODE.JS",
+      "Java",
+      "EXPRESS Js",
+      "MONGODB",
+      "Vue JS",
+      "REACT NATIVE",
+      "PYTHON",
+      "GIT",
+      "DOCKER",
+      "SQL",
+      "Cloud ",
+      "Kotlin",
+      "Prompt engeneering "
+    ]
+  },
+  "projects": {
+    "visible": true,
+    "title": "SELECTED WORK",
+    "items": [
+      {
+        "title": "SYNC EVENT",
+        "category": "EVENT MANAGEMENT / TICKETING PLATFORM",
+        "description": "A full-stack event management and ticketing ecosystem connecting event organizers, agents and clients.",
+        "stack": [
+          "MERN",
+          "REACT NATIVE",
+          "MONGODB",
+          "NODE.JS",
+          "EXPRESS",
+          "STRIPE",
+          "WEBSOCKETS"
+        ],
+        "github": "https://github.com",
+        "demo": "https://example.com",
+        "style": "featured",
+        "image": "https://images.unsplash.com/photo-1492684223066-81342ee5ff30?auto=format&fit=crop&w=1200&q=80"
+      },
+      {
+        "title": "PORTFOLIO SYSTEM",
+        "category": "CREATIVE DIGITAL PLATFORM",
+        "description": "A modular portfolio architecture for storytelling, software showcases, and editorial product narratives.",
+        "stack": [
+          "REACT",
+          "VITE",
+          "FRAMER MOTION",
+          "CSS",
+          "GRAPHIC DESIGN"
+        ],
+        "github": "https://github.com",
+        "demo": "https://example.com",
+        "style": "alt",
+        "image": "https://images.unsplash.com/photo-1516321318423-f06f85e504b3?auto=format&fit=crop&w=1200&q=80"
+      },
+      {
+        "title": "THREAT LAB",
+        "category": "SECURITY TOOLING / RESEARCH",
+        "description": "A focused toolkit for visualizing security data, automating reconnaissance workflows, and testing ideas quickly.",
+        "stack": [
+          "PYTHON",
+          "SECURITY",
+          "AUTOMATION",
+          "ANALYTICS",
+          "API"
+        ],
+        "github": "https://github.com",
+        "demo": "https://example.com",
+        "style": "compact",
+        "image": "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=1200&q=80"
+      }
+    ]
+  },
+  "experience": {
+    "visible": true,
+    "title": "EXPERIENCE",
+    "items": [
+      {
+        "year": "2024",
+        "role": "IN A START-UP WEB DEVELOPMENT",
+        "details": "Built and shipped modern interfaces for digital products and interactive experiences."
+      },
+      {
+        "year": "2025",
+        "role": "S2T — INTERNSHIP MANAGEMENT PLATFORM",
+        "details": "Developed workflow tools, dashboards, and user interfaces for internship management systems."
+      },
+      {
+        "year": "2025",
+        "role": "CYBERSECURITY BOOTCAMP - GOMYCODE",
+        "details": "Improved security awareness and hands-on testing across practical security concepts and tooling."
+      },
+      {
+        "year": "2026",
+        "role": "INTERNSHIP ",
+        "details": "Led product direction and engineering for a full-stack event ecosystem and client-facing platform."
+      },
+      {
+        "year": "2026",
+        "role": "SOFTWARE DEVELOPER",
+        "details": "Currently working as a full-stack developer in Digitalcook\nhttps://digitalcook.tn/"
+      }
+    ]
+  },
+  "credentials": {
+    "visible": true,
+    "title": "CREDENTIALS",
+    "mainInstitution": "HIGHER INSTITUTE OF TECHNOLOGICAL STUDIES OF DJERBA",
+    "mainDegree": "Bachelor's Degree in Information Technology",
+    "items": [
+      {
+        "label": "HIGHER INSTITUTE OF TECHNOLOGICAL STUDIES OF DJERBA",
+        "value": "Bachelor's Degree in Information Technology"
+      },
+      {
+        "label": "CYBERSECURITY TRAINING",
+        "value": "GOMYCODE"
+      },
+      {
+        "label": "IELTS ACADEMIC",
+        "value": "6.5"
+      },
+      {
+        "label": "GERMAN",
+        "value": "A2 → B2 GOAL"
+      }
+    ]
+  },
+  "contact": {
+    "visible": true,
+    "heading": "LET'S MAKE SOMETHING.",
+    "links": [
+      {
+        "label": "EMAIL",
+        "href": "mailto:sajedbenhamza@gmail.com"
+      },
+      {
+        "label": "GITHUB",
+        "href": "https://github.com"
+      },
+      {
+        "label": "LINKEDIN",
+        "href": "https://www.linkedin.com/in/sajed-ben-hamza-8770b031b?utm_source=share_via&utm_content=profile&utm_medium=member_android"
+      }
+    ],
+    "form": {
+      "nameLabel": "NAME",
+      "namePlaceholder": "YOUR NAME",
+      "emailLabel": "EMAIL",
+      "emailPlaceholder": "YOUR EMAIL",
+      "messageLabel": "MESSAGE",
+      "messagePlaceholder": "TELL ME ABOUT YOUR PROJECT",
+      "buttonText": "SEND"
+    }
+  },
+  "footer": {
+    "name": "SAJED BEN HAMZA",
+    "role": "SOFTWARE DEVELOPER",
+    "year": "2026",
+    "location": "TUNISIA",
+    "links": [
+      {
+        "label": "GITHUB",
+        "href": "https://github.com"
+      },
+      {
+        "label": "LINKEDIN",
+        "href": "https://www.linkedin.com/in/sajed-ben-hamza-8770b031b?utm_source=share_via&utm_content=profile&utm_medium=member_android"
+      },
+      {
+        "label": "EMAIL",
+        "href": "mailto:sajedbenhamza@gmail.com"
+      },
+      {
+        "label": "INSTAGRAM",
+        "href": "https://www.instagram.com/sajed_______ben_______hamza/"
+      }
+    ],
+    "note": "BUILT WITH CODE, CURIOSITY & TOO MUCH COFFEE AND NICOTINE."
+  }
+}
