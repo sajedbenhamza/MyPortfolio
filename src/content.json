@@ -148,14 +148,14 @@
     "title": "EXPERIENCE",
     "items": [
       {
-        "year": "2024",
-        "role": "IN A START-UP WEB DEVELOPMENT",
-        "details": "Built and shipped modern interfaces for digital products and interactive experiences."
+        "year": "2026",
+        "role": "SOFTWARE DEVELOPER",
+        "details": "Currently working as a full-stack developer in Digitalcook\n"
       },
       {
-        "year": "2025",
-        "role": "S2T — INTERNSHIP MANAGEMENT PLATFORM",
-        "details": "Developed workflow tools, dashboards, and user interfaces for internship management systems."
+        "year": "2026",
+        "role": "PFE  INTERNSHIP ",
+        "details": "Designed and developed a full-stack event management and ticketing platform, enabling event creation, ticket sales, online payments, attendee management, and QR code-based ticket validation, with dedicated dashboards and real-time notifications."
       },
       {
         "year": "2025",
@@ -163,14 +163,14 @@
         "details": "Improved security awareness and hands-on testing across practical security concepts and tooling."
       },
       {
-        "year": "2026",
-        "role": "INTERNSHIP ",
-        "details": "Led product direction and engineering for a full-stack event ecosystem and client-facing platform."
+        "year": "2025",
+        "role": "S2T — INTERNSHIP ",
+        "details": "Developed workflow tools, dashboards, and user interfaces for internship management systems."
       },
       {
-        "year": "2026",
-        "role": "SOFTWARE DEVELOPER",
-        "details": "Currently working as a full-stack developer in Digitalcook\nhttps://digitalcook.tn/"
+        "year": "2024",
+        "role": "INTERNSHIP",
+        "details": "Built and shipped modern interfaces for digital products and interactive experiences."
       }
     ]
   },
