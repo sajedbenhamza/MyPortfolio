@@ -91,6 +91,73 @@ function ProjectCard({ project, number, onCursor }) {
   )
 }
 
+// Sends the contact form to your inbox through Web3Forms (https://web3forms.com).
+function ContactForm({ form }) {
+  const [state, setState] = useState('idle') // idle | sending | sent | error
+
+  const handleSubmit = async (event) => {
+    event.preventDefault()
+    const formElement = event.currentTarget
+    const data = Object.fromEntries(new FormData(formElement))
+
+    if (data.botcheck) return // hidden field only bots fill in
+    if (!form.accessKey) {
+      console.error('Contact form: add your Web3Forms access key in the admin panel (Contact → Contact form).')
+      setState('error')
+      return
+    }
+
+    setState('sending')
+    try {
+      const response = await fetch('https://api.web3forms.com/submit', {
+        method: 'POST',
+        headers: { 'Content-Type': 'application/json', Accept: 'application/json' },
+        body: JSON.stringify({
+          access_key: form.accessKey,
+          subject: form.emailSubject,
+          from_name: data.name,
+          name: data.name,
+          email: data.email,
+          message: data.message,
+        }),
+      })
+      const result = await response.json().catch(() => ({}))
+      if (!response.ok || !result.success) throw new Error(result.message || 'Send failed')
+      formElement.reset()
+      setState('sent')
+    } catch (error) {
+      console.error('Contact form:', error)
+      setState('error')
+    }
+  }
+
+  return (
+    <form className="contact-form" onSubmit={handleSubmit}>
+      <label>
+        {form.nameLabel}
+        <input type="text" name="name" aria-label="Name" placeholder={form.namePlaceholder} required />
+      </label>
+      <label>
+        {form.emailLabel}
+        <input type="email" name="email" aria-label="Email" placeholder={form.emailPlaceholder} required />
+      </label>
+      <label>
+        {form.messageLabel}
+        <textarea name="message" aria-label="Message" placeholder={form.messagePlaceholder} rows="5" required />
+      </label>
+      <input type="checkbox" name="botcheck" className="form-trap" tabIndex={-1} autoComplete="off" aria-hidden="true" />
+      <button type="submit" disabled={state === 'sending'}>
+        {state === 'sending' ? form.sendingText : form.buttonText} <ArrowRight size={18} />
+      </button>
+      {(state === 'sent' || state === 'error') && (
+        <p className={`form-status ${state}`} role="status">
+          {state === 'sent' ? form.successMessage : form.errorMessage}
+        </p>
+      )}
+    </form>
+  )
+}
+
 function useTheme(theme) {
   useEffect(() => {
     const root = document.documentElement
@@ -347,23 +414,7 @@ function App() {
               </div>
             </div>
 
-            <form className="contact-form" onSubmit={(event) => event.preventDefault()}>
-              <label>
-                {contact.form.nameLabel}
-                <input type="text" name="name" aria-label="Name" placeholder={contact.form.namePlaceholder} />
-              </label>
-              <label>
-                {contact.form.emailLabel}
-                <input type="email" name="email" aria-label="Email" placeholder={contact.form.emailPlaceholder} />
-              </label>
-              <label>
-                {contact.form.messageLabel}
-                <textarea name="message" aria-label="Message" placeholder={contact.form.messagePlaceholder} rows="5" />
-              </label>
-              <button type="submit">
-                {contact.form.buttonText} <ArrowRight size={18} />
-              </button>
-            </form>
+            <ContactForm form={contact.form} />
           </motion.section>
         )}
       </main>

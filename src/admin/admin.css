@@ -469,3 +469,28 @@ textarea.adm-input {
     grid-template-columns: 90px 1fr;
   }
 }
+
+/* Publish */
+
+.adm-publish {
+  display: grid;
+  gap: 8px;
+  margin-top: 10px;
+  padding-top: 14px;
+  border-top: 1px solid var(--adm-line);
+}
+
+.adm-publish-btn {
+  border-color: var(--adm-ink);
+  background: var(--adm-ink);
+  color: #fff;
+}
+
+.adm-publish-btn:disabled {
+  background: #fff;
+  color: var(--adm-ink);
+}
+
+.adm-status.busy {
+  color: var(--adm-muted);
+}

@@ -846,3 +846,37 @@
     scroll-behavior: auto !important;
   }
 }
+
+/* Contact form feedback */
+
+.contact-form button:disabled {
+  opacity: 0.6;
+  cursor: wait;
+}
+
+.form-status {
+  margin: 0;
+  padding: 12px 14px;
+  border: 3px solid var(--ink);
+  font-size: 0.8rem;
+  font-weight: 800;
+  letter-spacing: 0.02em;
+}
+
+.form-status.sent {
+  background: var(--accent);
+}
+
+.form-status.error {
+  background: var(--ink);
+  color: var(--paper);
+}
+
+/* Hidden spam trap: people never see it, bots fill it in */
+.form-trap {
+  position: absolute;
+  left: -9999px;
+  width: 1px;
+  height: 1px;
+  opacity: 0;
+}

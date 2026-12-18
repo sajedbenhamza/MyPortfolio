@@ -25,7 +25,7 @@ export const SECTION_HELP = {
   projects: 'Your project cards. They are numbered automatically in this order.',
   experience: 'The timeline of jobs, internships and training.',
   credentials: 'Your degree, courses, languages and certificates.',
-  contact: 'The contact heading, links and the form text.',
+  contact: 'The contact heading, links and the form. Messages people send arrive in your email once the access key is filled in.',
   footer: 'The bottom of the page.',
 }
 
@@ -62,6 +62,11 @@ const KEY_LABELS = {
   form: 'Contact form',
   note: 'Closing line',
   target: 'Scrolls to',
+  accessKey: 'Web3Forms access key (free at web3forms.com, messages go to the email you sign up with)',
+  emailSubject: 'Subject of the emails you receive',
+  sendingText: 'Button text while sending',
+  successMessage: 'Message shown after sending',
+  errorMessage: 'Message shown if sending fails',
 }
 
 // Labels that depend on where the key is.
