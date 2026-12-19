@@ -9,7 +9,7 @@
   "theme": {
     "ink": "#111111",
     "paper": "#f3efe6",
-    "accent": "#d8ff52"
+    "accent": "#deff66"
   },
   "nav": {
     "items": [
@@ -52,7 +52,7 @@
     "text": "I'm a software developer interested in building useful and creative digital products while exploring cybersecurity, artificial intelligence, robotics and emerging technologies.",
     "portrait": "/portrait.png",
     "portraitAlt": "Portrait of Sajed Ben Hamza",
-    "portraitBlackAndWhite": false,
+    "portraitBlackAndWhite": true,
     "portraitWords": [
       "\"Any sufficiently advanced technology is indistinguishable from magic.\" "
     ],
