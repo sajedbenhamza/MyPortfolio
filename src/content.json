@@ -92,7 +92,7 @@
       {
         "title": "SYNC EVENT",
         "category": "EVENT MANAGEMENT / TICKETING PLATFORM",
-        "description": "A full-stack event management and ticketing ecosystem connecting event organizers, agents and clients.",
+        "description": "SyncEvent is a web and mobile event management and ticketing platform that allows companies to organize events, manage ticket sales, and monitor their activities. It integrates online payments, QR code ticket generation, real-time notifications, and a mobile application for on-site access control.",
         "stack": [
           "MERN",
           "REACT NATIVE",
@@ -102,10 +102,10 @@
           "STRIPE",
           "WEBSOCKETS"
         ],
-        "github": "https://github.com",
+        "github": "https://github.com/sajedbenhamza/SyncEvent.git",
         "demo": "https://example.com",
         "style": "featured",
-        "image": "https://images.unsplash.com/photo-1492684223066-81342ee5ff30?auto=format&fit=crop&w=1200&q=80"
+        "image": "/uploads/screenshot-2026-05-07-151820-mxv1x137.png"
       },
       {
         "title": "PORTFOLIO SYSTEM",
